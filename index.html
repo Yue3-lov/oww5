@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aura Coffee | 스페셜티 커피 안내서</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 상단 네비게이션 헤더 -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="#" class="brand-logo">
+        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+          <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+          <line x1="6" y1="1" x2="6" y2="4"></line>
+          <line x1="10" y1="1" x2="10" y2="4"></line>
+          <line x1="14" y1="1" x2="14" y2="4"></line>
+        </svg>
+        <span>Aura Coffee</span>
+      </a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#about">브랜드 소개</a></li>
+          <li><a href="#beans">대표 원두</a></li>
+          <li><a href="#brewing">추출 가이드</a></li>
+          <li><a href="#tips">커피 팁</a></li>
+        </ul>
+      </nav>
+      <a href="#beans" class="header-btn">원두 살펴보기</a>
+    </div>
+  </header>
+
+  <!-- 히어로 섹션 -->
+  <section class="hero-section">
+    <div class="container hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        스페셜티 커피 아카이브 &amp; 가이드
+      </div>
+      <h1 class="hero-title">한 잔의 커피에 담긴<br><span class="highlight-text">특별한 풍미와 이야기</span></h1>
+      <p class="hero-subtitle">
+        우리는 산지의 떼루아(Terroir)를 온전히 전달하는 프리미엄 스페셜티 원두를 탐구합니다.<br>
+        향긋한 꽃향기부터 묵직한 다크 초콜릿까지, 나만의 커피 취향을 발견해 보세요.
+      </p>
+      <div class="hero-actions">
+        <a href="#beans" class="btn btn-primary">추천 원두 보기</a>
+        <a href="#brewing" class="btn btn-secondary">브루잉 가이드</a>
+      </div>
+
+      <!-- 요약 지표 카드 -->
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number">100%</span>
+          <span class="stat-label">스페셜티 등급</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">88+</span>
+          <span class="stat-label">커핑 스코어 기준</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">4개국</span>
+          <span class="stat-label">다이렉트 트레이드</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">Fresh</span>
+          <span class="stat-label">주간 로스팅</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- 섹션 1: 브랜드 가치 및 철학 소개 -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">ABOUT US</span>
+          <h2 class="section-title">Aura Coffee가 추구하는 세 가지 가치</h2>
+          <p class="section-desc">좋은 원두는 산지와의 신뢰, 정밀한 로스팅, 그리고 올바른 추출에서 시작됩니다.</p>
+        </div>
+
+        <div class="cards-grid grid-3">
+          <!-- 카드 1 -->
+          <article class="info-card">
+            <div class="card-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+                <path d="M2 12h20"></path>
+              </svg>
+            </div>
+            <h3 class="card-title">산지 직거래 (Direct Trade)</h3>
+            <p class="card-text">
+              중간 유통 단계를 줄이고 중남미 및 아프리카의 로컬 농가와 직접 소통합니다. 농가에는 정당한 보상을, 소비자에게는 가장 신선한 생두를 제공합니다.
+            </p>
+            <div class="card-footer-info">
+              <span class="check-icon">✓</span> 공정무역 및 윤리적 소비 실천
+            </div>
+          </article>
+
+          <!-- 카드 2 -->
+          <article class="info-card">
+            <div class="card-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path>
+              </svg>
+            </div>
+            <h3 class="card-title">프로파일 맞춤 로스팅</h3>
+            <p class="card-text">
+              원두 품종과 가공 방식마다 숨겨진 고유의 향미 곡선이 있습니다. 컴퓨터 모니터링을 통해 미세한 열원 조절로 최적의 로스팅 포인트를 완성합니다.
+            </p>
+            <div class="card-footer-info">
+              <span class="check-icon">✓</span> 배치별 정밀 커핑 데이터 기록
+            </div>
+          </article>
+
+          <!-- 카드 3 -->
+          <article class="info-card">
+            <div class="card-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3 class="card-title">품질 보증 &amp; 아로마 밸브</h3>
+            <p class="card-text">
+              로스팅 직후 이산화탄소를 배출하고 외부 산소 유입을 완벽히 차단하는 전용 밸브 지퍼백으로 포장하여 첫 모금부터 마지막 잔까지 신선도를 보존합니다.
+            </p>
+            <div class="card-footer-info">
+              <span class="check-icon">✓</span> 산패 방지 알루미늄 배리어 패키지
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 섹션 2: 대표 원두 소개 카드 그리드 -->
+    <section id="beans" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">SIGNATURE BEANS</span>
+          <h2 class="section-title">취향에 맞게 고르는 대표 싱글 오리진</h2>
+          <p class="section-desc">밝고 화사한 과일 향미부터 묵직하고 고소한 단맛까지, 취향에 맞는 원두를 찾아보세요.</p>
+        </div>
+
+        <div class="cards-grid grid-4">
+          <!-- 원두 1 -->
+          <article class="bean-card">
+            <div class="bean-header">
+              <span class="process-tag light">Light Roast</span>
+              <span class="origin-tag">에티오피아</span>
+            </div>
+            <h3 class="bean-name">예가체프 첼베사 G1</h3>
+            <p class="bean-sub">Ethiopia Yirgacheffe Chelbesa</p>
+            <p class="bean-desc">
+              봄꽃처럼 피어나는 자스민 향과 백도의 부드러운 단맛, 베리류의 경쾌한 산미가 어우러진 화사한 커피.
+            </p>
+            <div class="flavor-notes">
+              <span class="note-pill">자스민</span>
+              <span class="note-pill">복숭아</span>
+              <span class="note-pill">얼그레이</span>
+            </div>
+            <div class="bean-meters">
+              <div class="meter-row">
+                <span class="meter-label">산미 (Acidity)</span>
+                <div class="meter-bar"><div class="meter-fill" style="width: 85%;"></div></div>
+              </div>
+              <div class="meter-row">
+                <span class="meter-label">바디 (Body)</span>
+                <div class="meter-bar"><div class="meter-fill" style="width: 45%;"></div></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 원두 2 -->
+          <article class="bean-card featured">
+            <div class="bean-badge">인기 추천</div>
+            <div class="bean-header">
+              <span class="process-tag medium">Medium Light</span>
+              <span class="origin-tag">콜롬비아</span>
+            </div>
+            <h3 class="bean-name">엘 파라이소 리치</h3>
+            <p class="bean-sub">Colombia El Paraiso Lychee</p>
+            <p class="bean-desc">
+              무산소 발효 공법으로 가공되어 풍성한 리치 열매와 요거트, 핑크 로즈의 입체적인 향미가 폭발적인 스페셜티.
+            </p>
+            <div class="flavor-notes">
+              <span class="note-pill">리치</span>
+              <span class="note-pill">플로럴</span>
+              <span class="note-pill">스위트 요거트</span>
+            </div>
+            <div class="bean-meters">
+              <div class="meter-row">
+                <span class="meter-label">산미 (Acidity)</span>
+                <div class="meter-bar"><div class="meter-fill" style="width: 75%;"></div></div>
+              </div>
+              <div class="meter-row">
+                <span class="meter-label">바디 (Body)</span>
+                <div class="meter-bar"><div class="meter-fill" style="width: 60%;"></div></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 원두 3 -->
+          <article class="bean-card">
+            <div class="bean-header">
+              <span class="process-tag medium-dark">Medium Roast</span>
+              <span class="origin-tag">과테말라</span>
+            </div>
+            <h3 class="bean-name">안티구아 핀카 메디나</h3>
+            <p class="bean-sub">Guatemala Antigua Medina</p>
+            <p class="bean-desc">
+              화산재 토양의 스모키한 매력과 진한 다크초콜릿, 구운 아몬드의 고소한 후미가 균형을 이루는 원두.
+            </p>
+            <div class="flavor-notes">
+              <span class="note-pill">다크초콜릿</span>
+              <span class="note-pill">아몬드</span>
+              <span class="note-pill">캐러멜</span>
+            </div>
+            <div class="bean-meters">
+              <div class="meter-row">
+                <span class="meter-label">산미 (Acidity)</span>
+                <div class="meter-bar"><div class="meter-fill" style="width: 40%;"></div></div>
+              </div>
+              <div class="meter-row">
+                <span class="meter-label">바디 (Body)</span>
+                <div class="meter-bar"><div class="meter-fill" style="width: 80%;"></div></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 원두 4 -->
+          <article class="bean-card">
+            <div class="bean-header">
+              <span class="process-tag medium">Medium Roast</span>
+              <span class="origin-tag">케냐</span>
+            </div>
+            <h3 class="bean-name">키린야가 AA 톱</h3>
+            <p class="bean-sub">Kenya Kirinyaga AA Top</p>
+            <p class="bean-desc">
+              묵직한 레드 와인 같은 질감과 블랙커런트의 농밀한 과즙, 시트러스한 단맛이 인상적인 아프리카 대표 원두.
+            </p>
+            <div class="flavor-notes">
+              <span class="note-pill">블랙커런트</span>
+              <span class="note-pill">자몽</span>
+              <span class="note-pill">브라운슈가</span>
+            </div>
+            <div class="bean-meters">
+              <div class="meter-row">
+                <span class="meter-label">산미 (Acidity)</span>
+                <div class="meter-bar"><div class="meter-fill" style="width: 80%;"></div></div>
+              </div>
+              <div class="meter-row">
+                <span class="meter-label">바디 (Body)</span>
+                <div class="meter-bar"><div class="meter-fill" style="width: 75%;"></div></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 섹션 3: 브루잉 가이드 -->
+    <section id="brewing" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">BREWING GUIDE</span>
+          <h2 class="section-title">가정에서 즐기는 홈카페 추출 매뉴얼</h2>
+          <p class="section-desc">추출 도구의 특성에 맞게 원두의 매력을 가장 잘 이끌어내는 레시피를 소개합니다.</p>
+        </div>
+
+        <div class="cards-grid grid-3">
+          <!-- 도구 1: 핸드드립 -->
+          <article class="guide-card">
+            <div class="guide-badge-step">Method 01</div>
+            <h3 class="guide-title">핸드드립 (Pour-over)</h3>
+            <p class="guide-desc">깔끔하고 선명한 산미와 꽃·과일 향을 가장 섬세하게 추출하는 방식입니다.</p>
+            <ul class="guide-specs">
+              <li>
+                <span class="spec-name">원두량 : 물</span>
+                <span class="spec-value">20g : 300ml (1:15)</span>
+              </li>
+              <li>
+                <span class="spec-name">물 온도</span>
+                <span class="spec-value">91°C ~ 93°C</span>
+              </li>
+              <li>
+                <span class="spec-name">분쇄도</span>
+                <span class="spec-value">중간 굵기 (굵은 소금)</span>
+              </li>
+              <li>
+                <span class="spec-name">추출 시간</span>
+                <span class="spec-value">2분 30초 내외</span>
+              </li>
+            </ul>
+            <div class="guide-tip">
+              <strong>Tip:</strong> 40ml 물로 30초간 뜸을 들여 가스를 충분히 빼주면 맛이 한층 깔끔해집니다.
+            </div>
+          </article>
+
+          <!-- 도구 2: 프렌치 프레스 -->
+          <article class="guide-card">
+            <div class="guide-badge-step">Method 02</div>
+            <h3 class="guide-title">프렌치 프레스 (Press)</h3>
+            <p class="guide-desc">커피 오일을 그대로 통과시켜 풍부한 바디감과 고소함을 온전히 느낄 수 있습니다.</p>
+            <ul class="guide-specs">
+              <li>
+                <span class="spec-name">원두량 : 물</span>
+                <span class="spec-value">18g : 270ml (1:15)</span>
+              </li>
+              <li>
+                <span class="spec-name">물 온도</span>
+                <span class="spec-value">94°C ~ 95°C</span>
+              </li>
+              <li>
+                <span class="spec-name">분쇄도</span>
+                <span class="spec-value">굵은 분쇄 (굵은 천일염)</span>
+              </li>
+              <li>
+                <span class="spec-name">침출 시간</span>
+                <span class="spec-value">4분 침출 후 프레스</span>
+              </li>
+            </ul>
+            <div class="guide-tip">
+              <strong>Tip:</strong> 플런저를 천천히 일정 속도로 눌러 미분 침출을 최소화하세요.
+            </div>
+          </article>
+
+          <!-- 도구 3: 에어로프레스 -->
+          <article class="guide-card">
+            <div class="guide-badge-step">Method 03</div>
+            <h3 class="guide-title">에어로프레스 (AeroPress)</h3>
+            <p class="guide-desc">공기 압력을 활용해 짧은 시간에 클린컵과 농밀한 텍스처를 모두 얻을 수 있습니다.</p>
+            <ul class="guide-specs">
+              <li>
+                <span class="spec-name">원두량 : 물</span>
+                <span class="spec-value">16g : 200ml (1:12.5)</span>
+              </li>
+              <li>
+                <span class="spec-name">물 온도</span>
+                <span class="spec-value">88°C ~ 90°C</span>
+              </li>
+              <li>
+                <span class="spec-name">분쇄도</span>
+                <span class="spec-value">약간 가는 분쇄 (정제염)</span>
+              </li>
+              <li>
+                <span class="spec-name">추출 시간</span>
+                <span class="spec-value">1분 30초 내외</span>
+              </li>
+            </ul>
+            <div class="guide-tip">
+              <strong>Tip:</strong> 역방향(Inverted) 방식으로 브루잉하면 더욱 진한 아로마를 추출할 수 있습니다.
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 섹션 4: 커피 상식 FAQ -->
+    <section id="tips" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">COFFEE TIPS</span>
+          <h2 class="section-title">알아두면 유용한 커피 상식</h2>
+          <p class="section-desc">원두 보관법과 디게싱, 맛있는 홈카페를 만드는 작은 디테일들입니다.</p>
+        </div>
+
+        <div class="cards-grid grid-2">
+          <!-- 상식 카드 1 -->
+          <article class="faq-card">
+            <div class="faq-icon">💡</div>
+            <div class="faq-body">
+              <h3 class="faq-question">원두는 냉장고에 보관해도 되나요?</h3>
+              <p class="faq-answer">
+                권장하지 않습니다. 원두는 냄새를 강하게 흡수하는 다공성 구조를 가지고 있어 냉장고의 다른 음식 냄새를 흡수하고, 꺼낼 때 생기는 결로 현상으로 인해 원두가 쉽게 산패됩니다. 직사광선을 피해 <strong>서늘하고 건조한 실온 밀폐 보관</strong>이 가장 좋습니다.
+              </p>
+            </div>
+          </article>
+
+          <!-- 상식 카드 2 -->
+          <article class="faq-card">
+            <div class="faq-icon">⏳</div>
+            <div class="faq-body">
+              <h3 class="faq-question">디게싱(Degassing)이란 무엇인가요?</h3>
+              <p class="faq-answer">
+                로스팅 직후 원두 내부에는 많은 양의 이산화탄소가 갇혀 있습니다. 이 가스가 빠져나가는 <strong>로스팅 후 3일~7일 사이</strong>가 커피 본연의 복합적인 아로마와 단맛이 가장 조화롭게 피어나는 골든 타임입니다.
+              </p>
+            </div>
+          </article>
+
+          <!-- 상식 카드 3 -->
+          <article class="faq-card">
+            <div class="faq-icon">💧</div>
+            <div class="faq-body">
+              <h3 class="faq-question">추출 시 물의 온도가 왜 중요한가요?</h3>
+              <p class="faq-answer">
+                물의 온도가 너무 높으면(95°C 이상) 쓴맛과 떫은맛 탄닌 성분이 과다 추출되기 쉽고, 너무 낮으면(85°C 이하) 단맛과 바디감이 충분히 우러나지 않아 밋밋해집니다. 라이트 로스팅은 92~94°C, 다크 로스팅은 88~90°C가 적당합니다.
+              </p>
+            </div>
+          </article>
+
+          <!-- 상식 카드 4 -->
+          <article class="faq-card">
+            <div class="faq-icon">⚙️</div>
+            <div class="faq-body">
+              <h3 class="faq-question">분쇄된 원두와 홀빈 중 어느 것이 좋은가요?</h3>
+              <p class="faq-answer">
+                가능하면 <strong>홀빈(통원두)</strong> 상태로 구매하여 추출 직전에 그라인딩하는 것을 권장합니다. 원두를 분쇄하면 공기 접촉 표면적이 수백 배 넓어져 15분 만에 향미 성분의 약 60%가 손실될 수 있습니다.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="brand-logo footer-logo">
+            <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+              <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+              <line x1="6" y1="1" x2="6" y2="4"></line>
+              <line x1="10" y1="1" x2="10" y2="4"></line>
+              <line x1="14" y1="1" x2="14" y2="4"></line>
+            </svg>
+            <span>Aura Coffee</span>
+          </div>
+          <p class="footer-tagline">매일 마시는 커피 한 잔을 소중한 미식의 경험으로 완성합니다.</p>
+        </div>
+        <div class="footer-links">
+          <div class="link-group">
+            <h4>탐색하기</h4>
+            <ul>
+              <li><a href="#about">브랜드 철학</a></li>
+              <li><a href="#beans">스페셜티 원두</a></li>
+              <li><a href="#brewing">추출 레시피</a></li>
+              <li><a href="#tips">홈카페 Q&amp;A</a></li>
+            </ul>
+          </div>
+          <div class="link-group">
+            <h4>품질 기준</h4>
+            <ul>
+              <li>SCA 85점 이상 큐그레이더 선별</li>
+              <li>Single Origin 100%</li>
+              <li>로스팅 후 48시간 내 발송</li>
+              <li>환경 친화 패키지</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Aura Coffee Guide. All rights reserved. 별도 서버 없이 오프라인 브라우저에서 바로 열 수 있는 정적 웹 페이지입니다.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
